@@ -1,5 +1,4 @@
 package kz.kaznu.mira.hw2;
-import java.util.Random;
 
 public class HomeWork3 {
     public static void main(String[] args) {
