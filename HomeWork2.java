@@ -1,5 +1,6 @@
 package kz.kaznu.mira.hw2;
 
+// Версия для проверки и изменений
 
 public class HomeWork2 {
     public static void main(String[] args) {
