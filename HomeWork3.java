@@ -2,11 +2,12 @@ package kz.kaznu.mira.hw2;
 
 public class HomeWork3 {
     public static void main(String[] args) {
-        int [][] sum = {{3, 5, 8}, {6, -9, 2}};
-        printSquare(4);
+        int [][] sum = {{3, 5, 8}, {6, -9, 2}, {3, -19, 5}};
         sumOfPositiveElement(sum);
 
-        int [][] array = {{3, 4, 6}, {2, 7, 6}};
+        printSquare(4);
+
+        int [][] array = {{3, 4, 6}, {2, 7, 6}, {5, 9 ,12}};
         diagonalOfNulls(array);
 
         int [][] array1 = {{2, 8, 5}, {3, 11, 0}};
@@ -28,6 +29,7 @@ public class HomeWork3 {
             }
         }
         System.out.println(res);
+        System.out.println();
     }
 
     /* Реализовать метод, который принимает в качестве аргумента int size и печатает в консоль квадрат из
@@ -44,6 +46,7 @@ public class HomeWork3 {
         if (size <= 0) {
             System.out.println("false");;
         }
+        System.out.println();
     }
 
     /* Реализовать метод, принимающий в качестве аргумента квадратный двумерный целочисленный массив, и
@@ -52,23 +55,34 @@ public class HomeWork3 {
     работу с диагоналями; */                                                 //j
     public static void diagonalOfNulls(int [][] array) {                    //i[][][]
         for (int i = 0; i < array.length; i++) {
-            array [i][i] = 0;
+            for (int j = 0; j < array[i].length; j++){
+                //array[i][i] = 0;
+                //System.out.println(array[i][j] + " ");
+                if (i==j){
+                    array[i][j] = 0;
+                }
+                System.out.print(array[i][j] + " ");
             }
-
-        System.out.println(array);
+            System.out.println();
+        }
+        System.out.println();
     }
+
+
+
 
     /* Реализовать метод findMax(int[][] array) который должен найти и вернуть максимальный элемент массива; */
     public static void findMax(int[][] array1) {
         int n = array1[0][0];
         for (int i = 0; i < array1.length; i++) {
-            for (int j = 0; j < array1.length; j++){
+            for (int j = 0; j < array1[i].length; j++){
                 if (array1[i][j] > n){
                     n = array1[i][j];
                 }
             }
         }
         System.out.println(n);
+        System.out.println();
     }
 
     /* Реализуйте метод, который считает сумму элементов второй строки или столбца двумерного массива (по
